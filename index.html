@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TownsHub</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Primary navigation">
+    <nav class="nav-list">
+      <button class="nav-item active" type="button" aria-label="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/><path d="m9 20 3-3 3 3"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" type="button" aria-label="Shops">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10M3 10l2-6h14l2 6"/><path d="M3 10a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg>
+        <span>Shops</span>
+      </button>
+      <button class="nav-item" type="button" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11h10.9l2-7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg>
+        <span>Cart</span>
+      </button>
+      <button class="nav-item" type="button" aria-label="Orders">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+        <span>Orders</span>
+      </button>
+      <button class="nav-item" type="button" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21c.6-4.2 3-6 7-6s6.4 1.8 7 6"/></svg>
+        <span>Account</span>
+      </button>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header class="masthead">
+      <div class="brand-icon">
+        <img src="assets/Icon-192.png" alt="TownsHub">
+      </div>
+      <button class="search-trigger" type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
+      </button>
+    </header>
+
+    <section class="content">
+      <label class="search-box" for="searchInput">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
+        <input id="searchInput" type="search" placeholder="Search products, like garr or masala" autocomplete="off">
+      </label>
+
+      <div class="category-heading">
+        <h1>Shop by category</h1>
+        <button type="button" class="see-all">See all</button>
+      </div>
+
+      <div class="categories" aria-label="Categories">
+        <button type="button" data-category="Grains &amp; flours">Grains &amp; flours</button>
+        <button type="button" data-category="Rice &amp; beans">Rice &amp; beans</button>
+        <button type="button" data-category="Spices &amp; seasoning">Spices &amp; seasoning</button>
+        <button type="button" data-category="Oils &amp; sauces">Oils &amp; sauces</button>
+        <button type="button" data-category="Dried &amp; smoked fish">Dried &amp; smoked fish</button>
+        <button type="button" data-category="Frozen fish &amp; meat">Frozen fish &amp; meat</button>
+        <button type="button" data-category="Fresh produce">Fresh produce</button>
+        <button type="button" data-category="Snacks &amp; drinks">Snacks &amp; drinks</button>
+        <button type="button" data-category="East &amp; Southern African">East &amp; Southern African</button>
+        <button type="button" data-category="Caribbean foods">Caribbean foods</button>
+        <button type="button" data-category="Indian foods">Indian foods</button>
+        <button type="button" data-category="Nepalese foods">Nepalese foods</button>
+      </div>
+
+      <div class="products" id="productList">
+        <article class="product-card" data-name="Ackee tinned" data-category="Grains &amp; flours">
+          <img src="assets/ackee-tinned-de967657.jpg" alt="Ackee, tinned">
+          <div class="product-info">
+            <h2>Ackee, tinned</h2>
+            <p>Sold by Island Spice Caribbean</p>
+            <div class="price">From €5.90 · 540 g tin <span>€10.93 / kg</span></div>
+          </div>
+          <button class="arrow" type="button" aria-label="View Ackee, tinned">›</button>
+        </article>
+        <article class="product-card" data-name="Ajwain jwano carom seeds" data-category="Spices &amp; seasoning">
+          <img src="assets/ajwain-jwano-bcf23f11.jpg" alt="Ajwain seeds">
+          <div class="product-info">
+            <h2>Ajwain (jwano, carom seeds)</h2>
+            <p>Sold by Himalaya Bazaar</p>
+            <div class="price">€2.50 · 100 g <span>€25.00 / kg</span></div>
+          </div>
+          <button class="arrow" type="button" aria-label="View Ajwain">›</button>
+        </article>
+        <article class="product-card" data-name="Amala yam flour" data-category="Grains &amp; flours">
+          <img src="assets/amala-yam-flour.jpg" alt="Amala yam flour">
+          <div class="product-info">
+            <h2>Amala (yam flour)</h2>
+            <p>Sold by TownsHub</p>
+            <div class="price">€5.60 · 1 kg <span>€5.60 / kg</span></div>
+          </div>
+          <button class="arrow" type="button" aria-label="View Amala">›</button>
+        </article>
+        <article class="product-card" data-name="Amchar green mango pickle" data-category="Oils &amp; sauces">
+          <img src="assets/amchar-sauce-e7ab844d.jpg" alt="Amchar green mango pickle">
+          <div class="product-info">
+            <h2>Amchar (green mango pickle)</h2>
+            <p>Sold by Island Spice Caribbean</p>
+            <div class="price">€4.90 · 300 g jar <span>€16.33 / kg</span></div>
+            <b class="stock">Low stock</b>
+          </div>
+          <button class="arrow" type="button" aria-label="View Amchar">›</button>
+        </article>
+        <article class="product-card" data-name="Atta wholewheat flour" data-category="Grains &amp; flours">
+          <img src="assets/atta-wholewheat.jpg" alt="Atta wholewheat flour">
+          <div class="product-info">
+            <h2>Atta (wholewheat flour)</h2>
+            <p>Sold by Spice Route India</p>
+          </div>
+          <button class="arrow" type="button" aria-label="View Atta">›</button>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
